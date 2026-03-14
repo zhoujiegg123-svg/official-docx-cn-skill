@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.log
+examples/*.docx
+examples/*.md
+examples/*.pdf
+!examples/README.md
